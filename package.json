@@ -13,7 +13,7 @@
     "postinstall": "command -v bun2nix >/dev/null && bun2nix -o bun.nix || true"
   },
   "dependencies": {
-    "hono": "^4.7.0"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250224.0"
